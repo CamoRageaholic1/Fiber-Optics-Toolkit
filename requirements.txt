@@ -20,5 +20,5 @@ openpyxl>=3.1.5
 xlsxwriter>=3.2.9
 
 # Testing (optional)
-pytest>=7.4.0
+pytest>=9.2.0
 pytest-cov>=4.1.0
