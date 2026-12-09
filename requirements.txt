@@ -21,4 +21,4 @@ xlsxwriter>=3.3.5
 
 # Testing (optional)
 pytest>=9.2.0
-pytest-cov>=4.1.0
+pytest-cov>=7.1.0
